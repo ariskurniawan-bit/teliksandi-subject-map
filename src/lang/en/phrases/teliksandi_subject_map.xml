@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE phrases SYSTEM "entities.dtd">
+<epp:phrases xmlns="http://www.w3.org/1999/xhtml" xmlns:epp="http://eprints.org/ep2/data/2.0" xmlns:epc="http://eprints.org/ep3/control">
+
+    <epp:phrase id="Plugin/Screen/EPMC/TeliksandiSubjectMap:title">Teliksandi Subject Map</epp:phrase>
+
+    <epp:phrase id="Plugin/Screen/Admin/TeliksandiSubjectMap:action:rebuild_map:title">Teliksandi Subject Map: Rebuild Cache</epp:phrase>
+    <epp:phrase id="Plugin/Screen/Admin/TeliksandiSubjectMap:action:rebuild_map:description">Regenerate the JSON knowledge graph and co-occurrence matrix used by Teliksandi Subject Map.</epp:phrase>
+    <epp:phrase id="Plugin/Screen/Admin/TeliksandiSubjectMap:rebuild_ok">Teliksandi Subject Map cache successfully rebuilt.</epp:phrase>
+    <epp:phrase id="Plugin/Screen/Admin/TeliksandiSubjectMap:rebuild_failed">Failed to rebuild Teliksandi Subject Map cache. Check repository logs.</epp:phrase>
+
+    <epp:phrase id="teliksandi_subject_map:page_title">Teliksandi Subject Map</epp:phrase>
+    <epp:phrase id="teliksandi_subject_map:subtitle">Interactive co-occurrence network, temporal overlay, and research density map</epp:phrase>
+    <epp:phrase id="teliksandi_subject_map:browse_tree_link">Browse Subject Tree</epp:phrase>
+
+</epp:phrases>

@@ -1,0 +1,52 @@
+#!/usr/bin/perl -w
+
+use strict;
+use FindBin;
+use lib "$FindBin::Bin/../../../perl_lib";
+use lib "$FindBin::Bin/../../../lib/plugins";
+use Getopt::Long;
+use Pod::Usage;
+
+use EPrints;
+
+=head1 NAME
+
+generate_teliksandi_subject_map - Build or refresh the Teliksandi Subject Map JSON cache
+
+=head1 SYNOPSIS
+
+generate_teliksandi_subject_map ARCHIVE_ID [--verbose] [--help]
+
+=cut
+
+my $verbose = 0;
+my $help    = 0;
+
+Getopt::Long::Configure("permute");
+GetOptions(
+	'verbose+' => \$verbose,
+	'help|?'   => \$help,
+) || pod2usage(2);
+
+pod2usage(1) if $help;
+my $repoid = shift @ARGV or pod2usage(2);
+
+my $session = EPrints::Session->new( 1, $repoid );
+die "Failed to load repository '$repoid'\n" unless defined $session;
+
+my $builder = $session->plugin( "Teliksandi::SubjectMapBuilder" );
+die "Teliksandi::SubjectMapBuilder plugin not available\n" unless defined $builder;
+
+my $t0 = time();
+$builder->build_and_save();
+my $dt = time() - $t0;
+
+if( $verbose )
+{
+	my $file = $builder->cache_file();
+	my $size = -s $file || 0;
+	print "Teliksandi Subject Map cache built at: $file ($size bytes) in ${dt}s\n";
+}
+
+$session->terminate();
+exit 0;

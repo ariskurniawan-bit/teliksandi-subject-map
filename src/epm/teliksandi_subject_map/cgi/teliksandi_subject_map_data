@@ -1,0 +1,33 @@
+use strict;
+use warnings;
+use EPrints;
+
+my $session = EPrints::Session->new();
+exit(0) unless defined $session;
+
+my $cfg = $session->config( "teliksandi_subject_map" ) || {};
+my $builder = $session->plugin( "Teliksandi::SubjectMapBuilder" );
+
+if( !$builder )
+{
+	$session->get_request->status( 500 );
+	$session->terminate;
+	exit 0;
+}
+
+my $force = ($session->param("rebuild") && $session->current_user && $session->current_user->allow("config/regen_views")) ? 1 : 0;
+my $json = $builder->read_or_build_cache( force => $force );
+
+$session->send_http_header(
+	content_type => "application/json; charset=utf-8",
+);
+my $r = $session->get_request;
+if( $r && $r->headers_out )
+{
+	$r->headers_out->set( "Cache-Control", "public, max-age=300" );
+}
+
+print STDOUT $json;
+
+$session->terminate;
+exit 0;

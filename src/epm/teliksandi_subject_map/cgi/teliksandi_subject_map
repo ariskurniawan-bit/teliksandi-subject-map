@@ -1,0 +1,38 @@
+use strict;
+use warnings;
+use EPrints;
+
+my $session = EPrints::Session->new();
+exit(0) unless defined $session;
+
+my $xml = $session->xml;
+my $rel_path = $session->config( "rel_path" ) || "";
+my $data_url = "$rel_path/cgi/teliksandi_subject_map_data";
+my $tree_url = "$rel_path/view/subjects/";
+my $js_url   = "$rel_path/javascript/teliksandi_subject_map.js?v=1.0.0";
+
+my $title = $session->html_phrase( "teliksandi_subject_map:page_title" );
+
+my $container = $xml->create_element( "div",
+	id             => "tsm-app",
+	class          => "tsm-app",
+	"data-data-url" => $data_url,
+	"data-tree-url" => $tree_url,
+);
+
+my $noscript = $xml->create_element( "noscript" );
+$noscript->appendChild( $xml->create_data_element( "p",
+	"Teliksandi Subject Map requires JavaScript enabled to render the interactive network visualization." ) );
+$container->appendChild( $noscript );
+
+my $loader = $xml->create_element( "div", class => "tsm-loading-banner", id => "tsm-initial-loading" );
+$loader->appendChild( $xml->create_text_node( "Loading Teliksandi Subject Map..." ) );
+$container->appendChild( $loader );
+
+my $script = $session->make_javascript( undef, src => $js_url, defer => "defer" );
+$container->appendChild( $script );
+
+$session->build_page( $title, $container, "teliksandi_subject_map" );
+$session->send_page();
+$session->terminate();
+exit 0;

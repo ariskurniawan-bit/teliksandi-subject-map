@@ -1,0 +1,188 @@
+<?xml version='1.0' encoding='utf-8'?>
+<epm id='http://bazaar.eprints.org/id/epm/teliksandi_subject_map' xmlns='http://eprints.org/ep2/data/2.0'>
+  <epmid>teliksandi_subject_map</epmid>
+  <uri>http://bazaar.eprints.org/id/epm/teliksandi_subject_map</uri>
+  <documents>
+    <document id='http://bazaar.eprints.org/id/document/1'>
+      <docid>1</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id='http://bazaar.eprints.org/id/file/1'>
+          <fileid>1</fileid>
+          <datasetid>document</datasetid>
+          <objectid>1</objectid>
+          <filename>epm/teliksandi_subject_map/bin/generate_teliksandi_subject_map</filename>
+          <mime_type>text/x-perl</mime_type>
+          <hash>1512fa2e7add51ea883a4136048b4bf6</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>1129</filesize>
+          <mtime>2026-12-17 08:30:22</mtime>
+        </file>
+        <file id='http://bazaar.eprints.org/id/file/2'>
+          <fileid>2</fileid>
+          <datasetid>document</datasetid>
+          <objectid>1</objectid>
+          <filename>epm/teliksandi_subject_map/cfg/cfg.d/z_teliksandi_subject_map.pl</filename>
+          <mime_type>text/x-perl</mime_type>
+          <hash>9d4b0fd69e636fa64748e2e0a213a1d1</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>1032</filesize>
+          <mtime>2026-12-17 08:30:13</mtime>
+        </file>
+        <file id='http://bazaar.eprints.org/id/file/3'>
+          <fileid>3</fileid>
+          <datasetid>document</datasetid>
+          <objectid>1</objectid>
+          <filename>epm/teliksandi_subject_map/cfg/static/javascript/auto/96_teliksandi_subject_tree.js</filename>
+          <mime_type>application/javascript</mime_type>
+          <hash>6e622cbbe9dc7695689b8c2ac7b0359f</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>11861</filesize>
+          <mtime>2026-12-17 08:31:53</mtime>
+        </file>
+        <file id='http://bazaar.eprints.org/id/file/4'>
+          <fileid>4</fileid>
+          <datasetid>document</datasetid>
+          <objectid>1</objectid>
+          <filename>epm/teliksandi_subject_map/cfg/static/javascript/teliksandi_subject_map.js</filename>
+          <mime_type>application/javascript</mime_type>
+          <hash>8900156ba3bb01b113a5bb4291c7fece</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>41381</filesize>
+          <mtime>2026-12-17 08:31:53</mtime>
+        </file>
+        <file id='http://bazaar.eprints.org/id/file/5'>
+          <fileid>5</fileid>
+          <datasetid>document</datasetid>
+          <objectid>1</objectid>
+          <filename>epm/teliksandi_subject_map/cfg/static/style/auto/teliksandi_subject_map.css</filename>
+          <mime_type>text/css</mime_type>
+          <hash>7e0bb31738a6f9795ccd0255e11c8755</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>9843</filesize>
+          <mtime>2026-12-17 08:31:53</mtime>
+        </file>
+        <file id='http://bazaar.eprints.org/id/file/6'>
+          <fileid>6</fileid>
+          <datasetid>document</datasetid>
+          <objectid>1</objectid>
+          <filename>epm/teliksandi_subject_map/cgi/teliksandi_subject_map</filename>
+          <mime_type>text/x-perl</mime_type>
+          <hash>1106930d03bf0f334a395ff27727aa0d</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>1340</filesize>
+          <mtime>2026-12-17 08:30:30</mtime>
+        </file>
+        <file id='http://bazaar.eprints.org/id/file/7'>
+          <fileid>7</fileid>
+          <datasetid>document</datasetid>
+          <objectid>1</objectid>
+          <filename>epm/teliksandi_subject_map/cgi/teliksandi_subject_map_data</filename>
+          <mime_type>text/x-perl</mime_type>
+          <hash>0c9e329065bc14ad4b75cd12c3deb630</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>789</filesize>
+          <mtime>2026-12-17 08:30:22</mtime>
+        </file>
+        <file id='http://bazaar.eprints.org/id/file/8'>
+          <fileid>8</fileid>
+          <datasetid>document</datasetid>
+          <objectid>1</objectid>
+          <filename>lang/en/phrases/teliksandi_subject_map.xml</filename>
+          <mime_type>application/xml</mime_type>
+          <hash>4a39b4b87b4b56a9b599dd683ea7e535</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>1320</filesize>
+          <mtime>2026-12-17 08:30:22</mtime>
+        </file>
+        <file id='http://bazaar.eprints.org/id/file/9'>
+          <fileid>9</fileid>
+          <datasetid>document</datasetid>
+          <objectid>1</objectid>
+          <filename>plugins/EPrints/Plugin/Screen/Admin/TeliksandiSubjectMap.pm</filename>
+          <mime_type>text/x-perl</mime_type>
+          <hash>2820b61a550e388844ada3ec23ae8a07</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>1098</filesize>
+          <mtime>2026-12-17 08:30:13</mtime>
+        </file>
+        <file id='http://bazaar.eprints.org/id/file/10'>
+          <fileid>10</fileid>
+          <datasetid>document</datasetid>
+          <objectid>1</objectid>
+          <filename>plugins/EPrints/Plugin/Screen/EPMC/TeliksandiSubjectMap.pm</filename>
+          <mime_type>text/x-perl</mime_type>
+          <hash>508f2faaa078b98ddc3d3b6d761d1ee6</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>992</filesize>
+          <mtime>2026-12-17 08:30:13</mtime>
+        </file>
+        <file id='http://bazaar.eprints.org/id/file/11'>
+          <fileid>11</fileid>
+          <datasetid>document</datasetid>
+          <objectid>1</objectid>
+          <filename>plugins/EPrints/Plugin/Teliksandi/SubjectMapBuilder.pm</filename>
+          <mime_type>text/x-perl</mime_type>
+          <hash>24c3b2b6e274e0c8b6f8d7db81137611</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>13899</filesize>
+          <mtime>2026-12-17 08:30:13</mtime>
+        </file>
+        <file id='http://bazaar.eprints.org/id/file/12'>
+          <fileid>12</fileid>
+          <datasetid>document</datasetid>
+          <objectid>1</objectid>
+          <filename>static/images/epm/teliksandi_subject_map.png</filename>
+          <mime_type>image/png</mime_type>
+          <hash>fae94684ecd6d2f327fbbc5c86821b4a</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>4237</filesize>
+          <mtime>2026-12-17 08:35:00</mtime>
+        </file>
+      </files>
+      <format>other</format>
+      <language>en</language>
+      <security>public</security>
+      <content>install</content>
+    </document>
+    <document id='http://bazaar.eprints.org/id/document/2'>
+      <docid>2</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id='http://bazaar.eprints.org/id/file/13'>
+          <fileid>13</fileid>
+          <datasetid>document</datasetid>
+          <objectid>2</objectid>
+          <filename>static/images/epm/teliksandi_subject_map.png</filename>
+          <mime_type>image/png</mime_type>
+          <hash>fae94684ecd6d2f327fbbc5c86821b4a</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>4237</filesize>
+          <mtime>2026-12-17 08:35:00</mtime>
+        </file>
+      </files>
+      <mime_type>image/png</mime_type>
+      <format>image</format>
+      <language>en</language>
+      <security>public</security>
+      <main>static/images/epm/teliksandi_subject_map.png</main>
+      <content>coverimage</content>
+    </document>
+  </documents>
+  <version>1.0.0</version>
+  <controller>EPMC::TeliksandiSubjectMap</controller>
+  <creators>
+    <item>
+      <name>
+        <family>Kurniawan</family>
+        <given>Aris</given>
+      </name>
+      <id>repository@unsoed.ac.id</id>
+    </item>
+  </creators>
+  <datestamp>2026-12-17 08:35:00</datestamp>
+  <title>Teliksandi Subject Map</title>
+  <description>Universal collapsible Subject Tree browser (/view/subjects/) and interactive VOSviewer-style Knowledge Map (/cgi/teliksandi_subject_map) for EPrints 3.3.x. Automatically adapts to any subject classification scheme (Sears List, DDC, LCC, MeSH, or custom trees) with Network, Temporal Overlay, and Density Heatmap modes, co-occurrence clustering, division/branch filtering, PNG export, and 1-click Admin cache rebuild.</description>
+  <home_page>https://repository.unsoed.ac.id/</home_page>
+  <icon>images/epm/teliksandi_subject_map.png</icon>
+</epm>
